@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "title": "How I Started Web Development",
+    "author": "Alex",
+    "date": "Feb 20, 2026",
+    "category": "Career",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80",
+    "excerpt": "My journey into frontend development started with a simple curiosity about how websites work.",
+    "content": "# My Journey\n\nWeb development has been a fascinating journey for me. It started when I was 15.\n\n## Key Lessons\n\n1. Consistency is key.\n2. Don't be afraid to break things.\n3. Read documentation."
+  },
+  
+  {
+    "id": 2,
+    "title": "The Future of AI in Design",
+    "author": "Sarah",
+    "date": "Mar 10, 2026",
+    "category": "Design",
+    "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=600&q=80",
+    "excerpt": "Artificial Intelligence is reshaping how we approach UI/UX.",
+    "content": "# AI in Design\n\nAI tools are no longer just buzzwords; they are practical assistants for designers.\n\n> \"AI is a tool, not a replacement.\""
+  },
+  {
+    "id": 3,
+    "title": "Minimalism in 2026",
+    "author": "Alex",
+    "date": "Apr 05, 2026",
+    "category": "Design",
+    "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=600&q=80",
+    "excerpt": "Why less is still more. A deep dive into the minimalist aesthetic.",
+    "content": "# Minimalism\n\nMinimalism isn't just about white space; it's about focus."
+  }
+]
